@@ -223,6 +223,7 @@
 
 <!-- COMMUNITY_ADDITIONS_START -->
 <!-- Open a Pull Request adding your Travel MCP server below! Merged PRs are preserved across catalog syncs and promoted into TravelKit.dev with a dedicated listing page & SVG badge. -->
+- **[Google Flights MCP Server](https://github.com/johnisanerd/alphaosint-mcp-servers/tree/main/servers/google-flights)** (Community · Read-Only) `https://mcp.apify.com/?tools=johnvc/Google-Flights-Data-Scraper-Flight-and-Price-Search` — Unofficial Google Flights search returning fares, airlines, stops and layovers as JSON; needs an Apify account.
 <!-- COMMUNITY_ADDITIONS_END -->
 
 ---
